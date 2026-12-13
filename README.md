@@ -1,41 +1,41 @@
-IT Help Desk & Technical Support Portfolio
+# IT Help Desk & Technical Support Portfolio
 
-Maintained by: Kudakwashe Pondani
-Location: Dubai, United Arab Emirates | Availability: Immediate
-Practical IT Help Desk runbooks, L1/L2 troubleshooting case studies, and network/endpoint support documentation built from hands-on technical support experience and lab scenarios.
+**Kudakwashe Pondani** | Dubai, United Arab Emirates | Available immediately
 
-🛠️ Core IT Support Skills
+L1/L2 troubleshooting scenarios and support notes, drawn from hands-on technical support experience and lab work.
 
-• Help Desk & Ticketing: L1/L2 ticket triage, plain-language user support, root-cause diagnosis, and complete escalation documentation.
-• Identity & Access Management: Active Directory (user accounts, password resets, account lockouts), MFA/SSO prompts, and VPN troubleshooting.
-• Endpoints & Hardware: Windows 10/11 & Windows Server configuration, OS/security patching, software deployment, hardware diagnostics (RAM, CPU, PSU, HDD/SSD), and printers/scanners.
-• Networking & Connectivity: LAN/WAN administration, TCP/IP, DNS, DHCP, wired/Wi-Fi troubleshooting, CAT5/6 cabling, and basic network diagnostics (ping, ipconfig, nslookup, tracert).
-• Security Awareness: Microsoft Sentinel & Defender XDR basics, Windows Event Logs, phishing triage, and endpoint hardening.
+## 🛠️ Core IT Support Skills
 
-📂 Troubleshooting Runbooks & Labs
+- **Help desk and ticketing:** L1/L2 triage, plain-language user support, root-cause diagnosis and clear escalation notes.
+- **Identity and access:** Active Directory basics (password resets, account lockouts), MFA prompts and VPN troubleshooting.
+- **Endpoints and hardware:** Windows and Windows Server configuration, patching, software deployment, hardware diagnostics (RAM, CPU, PSU, HDD/SSD), printers and scanners.
+- **Networking:** LAN/WAN, TCP/IP, DNS, DHCP, wired and Wi-Fi troubleshooting, CAT5/6 cabling, `ping`, `ipconfig`, `nslookup`, `tracert`.
+- **Security awareness:** Microsoft Sentinel and Defender XDR basics, Windows Event Logs and endpoint hardening.
 
+## 📂 Troubleshooting Scenarios
 
-Case ID	Category	Issue & Resolution Summary	Tools & Commands Used
-CASE-01
-	Identity & Access	Diagnosed repeated Active Directory account lockouts caused by cached credentials on a secondary workstation.	ADUC, Event Viewer (4740, 4625), Credential Manager
-CASE-02
-	Networking	Isolated and resolved an internal web app outage caused by a missing DNS A record and stale client cache.	ipconfig, ping, nslookup, Test-NetConnection
-CASE-03
-	Remote & Wi-Fi	Resolved intermittent Wi-Fi drops and remote VPN authentication errors for hybrid staff.	Network Adapter Reset, DNS Flush, VPN Client Logs
-CASE-04
-	Endpoint Support	Performed slow workstation triage, disk/memory checks, and scheduled OS security patching.	Task Manager, Resource Monitor, sfc /scannow, DISM
+| Case | Category | Issue and resolution | Tools and commands |
+|---|---|---|---|
+| 01 | Identity and access | Traced repeated Active Directory lockouts to cached credentials on a second workstation. | ADUC, Event Viewer (4740, 4625), Credential Manager |
+| 02 | Networking | Resolved an internal web app outage caused by a missing DNS A record and a stale client cache. | `ipconfig`, `ping`, `nslookup`, `Test-NetConnection` |
+| 03 | Remote and Wi-Fi | Resolved Wi-Fi drops and VPN authentication errors for hybrid staff. | Network adapter reset, DNS flush, VPN client logs |
+| 04 | Endpoint support | Triaged a slow workstation, checked disk and memory, and applied security patches. | Task Manager, Resource Monitor, `sfc /scannow`, DISM |
 
+## 🔐 Web Security Labs
 
-📜 Certifications
+- **[SQL injection](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data):** used Burp Suite to modify a product category filter request and display hidden products.
+- **Server-side template injection (SSTI):** PortSwigger Web Security Academy practice on how unsafe user input in server templates can be exploited, and how to prevent it.
 
-• CompTIA A+ (Core 1 & Core 2)
-• CompTIA Network+
-• CompTIA Security+
-• CompTIA PenTest+
-• Microsoft Certified: Security Operations Analyst Associate (SC-200)
+## 📜 Certifications
 
-📫 Contact
+- CompTIA A+ (Core 1 and Core 2)
+- CompTIA Network+
+- CompTIA Security+
+- CompTIA PenTest+
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
-• Email: kudakwashepondani27@gmail.com
-• Phone: +971 54 542 0453
-• LinkedIn: Kudakwashe Pondani
+## 📫 Contact
+
+- Email: kudakwashepondani27@gmail.com
+- Phone: +971 54 542 0453
+- LinkedIn: Kudakwashe Pondani
