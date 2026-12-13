@@ -21,6 +21,35 @@ L1/L2 troubleshooting scenarios and support notes, drawn from hands-on technical
 | 03 | Remote and Wi-Fi | Resolved Wi-Fi drops and VPN authentication errors for hybrid staff. | Network adapter reset, DNS flush, VPN client logs |
 | 04 | Endpoint support | Triaged a slow workstation, checked disk and memory, and applied security patches. | Task Manager, Resource Monitor, `sfc /scannow`, DISM |
 
+## 🧭 Common Ticket Runbooks
+
+Step-by-step guides for everyday helpdesk requests.
+
+### Password reset or account lockout
+1. Verify the user’s identity using the company’s process.
+2. In ADUC, check whether the account is locked, disabled or expired.
+3. Unlock or reset, and require a new password at next sign-in.
+4. If it locks again, check for saved old credentials on phones, mapped drives and Credential Manager.
+5. Confirm the user can sign in, then record the cause.
+
+### No internet or network
+1. Ask who else is affected, and check the cable or Wi-Fi.
+2. Run `ipconfig /all`. An address starting 169.254 points to a DHCP problem.
+3. Ping the gateway, then a public IP address, then run `nslookup` to test DNS.
+4. Fix at the failed step, or escalate with these results.
+
+### Printer not printing
+1. Check power, paper, toner and error messages.
+2. Confirm the correct default printer and clear stuck jobs.
+3. Restart the Print Spooler service.
+4. Print a test page, and reinstall the driver if needed.
+
+### Slow computer
+1. Ask when it started and what changed.
+2. Check CPU, memory and disk use in Task Manager.
+3. Review startup apps, free disk space and pending updates.
+4. Run `DISM /Online /Cleanup-Image /RestoreHealth`, then `sfc /scannow`.
+
 ## 🔐 Web Security Labs
 
 - **[SQL injection](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data):** used Burp Suite to modify a product category filter request and display hidden products.
